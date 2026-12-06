@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 554" role="img" aria-labelledby="title desc">
+  <title id="title">Грузовик доставки</title>
+  <desc id="desc">Черный грузовик в белом круге с красной окантовкой</desc>
+  <rect x="1" y="1" width="543" height="552" rx="28" fill="#fff"/>
+  <circle cx="272.5" cy="277" r="267" fill="#fff" stroke="#101010" stroke-width="2"/>
+  <circle cx="272.5" cy="277" r="239" fill="#fff" stroke="#f20d18" stroke-width="40"/>
+  <rect x="211" y="167" width="234" height="152" rx="18" fill="#050505"/>
+  <path d="M84 353V278l27-45c5-8 13-13 22-13h46c12 0 21 10 21 22v77h47v35H84Z" fill="#050505"/>
+  <path d="M84 319h361v35H84z" fill="#050505"/>
+  <path d="M123 237h52c5 0 9 4 9 9v35h-93l23-37c2-4 5-7 9-7Z" fill="#fff"/>
+  <circle cx="156" cy="356" r="34" fill="#050505"/>
+  <circle cx="156" cy="356" r="19" fill="#fff"/>
+  <circle cx="392" cy="356" r="34" fill="#050505"/>
+  <circle cx="392" cy="356" r="19" fill="#fff"/>
+</svg>

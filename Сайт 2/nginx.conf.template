@@ -1,0 +1,22 @@
+server {
+    listen ${PORT};
+    server_name _;
+    root /usr/share/nginx/html;
+    index index.html;
+    charset utf-8;
+
+    location ~* \.jfif$ {
+        default_type image/jpeg;
+        try_files $uri =404;
+        expires 7d;
+    }
+
+    location /images/ {
+        try_files $uri =404;
+        expires 7d;
+    }
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}
